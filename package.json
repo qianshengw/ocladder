@@ -1,0 +1,35 @@
+{
+  "name": "loaceda",
+  "private": true,
+  "version": "0.0.1",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "android:sync": "npm run build && cap sync android",
+    "android:open": "cap open android"
+  },
+  "dependencies": {
+    "@capacitor-community/sqlite": "^8.1.1",
+    "@capacitor/android": "^8.6.2",
+    "@capacitor/app": "^8.1.2",
+    "@capacitor/core": "^8.6.2",
+    "@capacitor/filesystem": "^8.1.5",
+    "@capacitor/keyboard": "^8.0.6",
+    "@capacitor/share": "^8.0.3",
+    "@capawesome-team/capacitor-android-foreground-service": "^8.1.0",
+    "capacitor-secure-storage-plugin": "^0.14.2",
+    "framework7": "^9.3.0",
+    "framework7-icons": "^5.0.5",
+    "framework7-vue": "^9.3.0",
+    "vue": "^3.5.46"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^8.6.2",
+    "@vitejs/plugin-vue": "^6.0.11",
+    "typescript": "^5.9.3",
+    "vite": "^8.3.8",
+    "vue-tsc": "^3.3.14"
+  }
+}

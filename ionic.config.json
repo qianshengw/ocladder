@@ -1,0 +1,5 @@
+{
+  "name": "loaceda",
+  "type": "vue",
+  "integrations": { "capacitor": {} }
+}

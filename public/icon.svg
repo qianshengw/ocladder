@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108">
+  <!-- 奶油色底、朱红方块与倾斜的深色梯形构成。 -->
+  <rect width="108" height="108" rx="22" fill="#F2EBDC"/>
+  <rect x="61" y="30" width="16" height="16" fill="#C83227" transform="rotate(-10 69 38)"/>
+  <g fill="#252420" transform="rotate(23 51 55)">
+    <path d="M38 28h5v53h-5zM56 26h5v53h-5z"/>
+    <path d="M43 35h13v4H43zM43 46h13v4H43zM43 57h13v4H43zM43 68h13v4H43z"/>
+  </g>
+</svg>

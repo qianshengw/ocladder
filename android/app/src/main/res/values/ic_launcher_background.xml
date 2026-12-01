@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 启动图标使用的背景色。 -->
+<resources>
+    <color name="ic_launcher_background">#F2EBDC</color>
+</resources>

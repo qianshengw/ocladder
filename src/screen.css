@@ -1,0 +1,81 @@
+/* 全局样式：调整 Framework7 的安全区、控件尺寸和页面转场。 */
+.loaceda-page {
+  /* 同时兼容 WebView 提供的安全区和 Capacitor 注入的状态栏高度。 */
+  --f7-safe-area-top: max(env(safe-area-inset-top, 0px), var(--safe-area-inset-top, 0px));
+  --f7-button-large-height: 50px;
+  --f7-tabbar-icons-height: 88px;
+  --f7-tabbar-icons-tablet-height: 88px;
+  --f7-tabbar-label-font-size: 14px;
+}
+
+.loaceda-page .workspace { margin: 0 auto; padding: 0 0 16px; max-width: 700px; }
+.loaceda-page .role-fab {
+  --f7-fab-size: 68px;
+  --f7-fab-button-size: 56px;
+  --f7-fab-label-font-size: 16px;
+  --f7-fab-label-padding: 9px 14px;
+  bottom: calc(var(--f7-safe-area-bottom) + 8px);
+}
+/* 空历史和空角色列表共用几何插图的布局与配色。 */
+.empty-card .card-content { text-align: center; }
+.empty-card .button { max-width: 280px; margin: 16px auto 0; }
+.empty-illustration { display: block; width: min(100%, 240px); height: auto; margin: 4px auto 12px; }
+.loaceda-page .message-text { white-space: pre-wrap; overflow-wrap: anywhere; }
+.loaceda-page .message-footer .link { min-height: 32px; padding-inline: 5px; }
+.memory-sources p { white-space: pre-wrap; overflow-wrap: anywhere; }
+.loaceda-page .persona-editor textarea { min-height: 216px; }
+.stack { display: grid; gap: 10px; }
+.group-controls, .usage-chips, .response-status { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.send-button { min-width: 68px; }
+
+/* 节点图的连线、文字和触控区随应用主题调整。 */
+.network .star-map { display: block; width: 100%; max-height: 320px; margin-bottom: 12px; border-radius: 12px; background: var(--f7-md-surface-container-high, #f0eef6); }
+.network .star-map g { cursor: pointer; }
+.network .star-map line { stroke: var(--f7-md-outline, #767680); }
+.network .star-map text { fill: var(--f7-md-on-surface, #25243a); text-anchor: middle; font-size: 10px; }
+.network .star-map circle { stroke: var(--f7-md-outline, #767680); }
+
+
+/* 切换底栏、进入详情和返回时分别使用对应方向的位移。 */
+.detail-content { margin: 0; padding: 0; }
+.page-forward-enter-active, .page-back-enter-active, .page-left-enter-active, .page-right-enter-active {
+  transition: opacity 220ms ease-out, transform 240ms cubic-bezier(.2,.75,.25,1);
+}
+.page-forward-leave-active, .page-back-leave-active, .page-left-leave-active, .page-right-leave-active {
+  transition: opacity 110ms ease-in;
+}
+.page-forward-enter-from { opacity: 0; transform: translateX(22px); }
+.page-back-enter-from { opacity: 0; transform: translateX(-22px); }
+.page-left-enter-from { opacity: 0; transform: translateX(14px); }
+.page-right-enter-from { opacity: 0; transform: translateX(-14px); }
+.page-forward-leave-to, .page-back-leave-to, .page-left-leave-to, .page-right-leave-to { opacity: 0; }
+
+.detail-switch-enter-active { transition: opacity 180ms ease-out, transform 180ms ease-out; }
+.detail-switch-leave-active { transition: opacity 90ms ease-in; }
+.detail-switch-enter-from { opacity: 0; transform: translateY(6px); }
+.detail-switch-leave-to { opacity: 0; }
+
+.network .star-map g { transition: opacity 160ms ease-out; }
+.network .star-map [role='button']:focus-visible { outline: 2px solid var(--f7-md-primary); outline-offset: 3px; }
+
+@media (prefers-reduced-motion: reduce) {
+  .workspace, .detail-content, .network .star-map g { transition: none !important; }
+}
+/* 转场期间等待触控目标停稳，避免点到移动中的控件。 */
+.page-forward-enter-active, .page-back-enter-active, .page-left-enter-active, .page-right-enter-active,
+.page-forward-leave-active, .page-back-leave-active, .page-left-leave-active, .page-right-leave-active,
+.detail-switch-enter-active, .detail-switch-leave-active { pointer-events: none; }
+.network .star-map .star-hit { stroke: none; pointer-events: all; }
+
+
+.loaceda-page .role-workspace { padding-bottom: 84px; }
+.role-fab.fab-opened .fab-label { pointer-events: auto; }
+
+.empty-illustration .shape-ink { fill: var(--f7-md-on-surface); }
+.empty-illustration .shape-red { fill: #d2342e; }
+.empty-illustration .shape-blue { fill: #3159ae; }
+.dark .empty-illustration .shape-red { fill: #ff6a60; }
+.dark .empty-illustration .shape-blue { fill: #779df5; }
+/* 角色列表和单聊列表使用同一圆形头像，编辑页提供较大的预览。 */
+.loaceda-page .role-avatar { display: block; width: 40px; height: 40px; border-radius: 50%; object-fit: cover; }
+.loaceda-page .role-avatar-preview { width: 52px; height: 52px; }

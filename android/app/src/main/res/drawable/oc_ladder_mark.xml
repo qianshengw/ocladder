@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ocLadder 图标前景：倾斜的深色梯子与朱红方块。 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <group android:rotation="-10" android:pivotX="69" android:pivotY="38">
+        <path android:fillColor="#C83227" android:pathData="M61,30h16v16h-16z" />
+    </group>
+    <group android:rotation="23" android:pivotX="51" android:pivotY="55">
+        <path android:fillColor="#252420"
+            android:pathData="M38,28h5v53h-5zM56,26h5v53h-5zM43,35h13v4h-13zM43,46h13v4h-13zM43,57h13v4h-13zM43,68h13v4h-13z" />
+    </group>
+</vector>

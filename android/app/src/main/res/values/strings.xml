@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<!-- Android 应用名称、窗口标题和包标识相关字符串。 -->
+<resources>
+    <string name="app_name">ocLadder</string>
+    <string name="title_activity_main">ocLadder</string>
+    <string name="package_name">com.example.loaceda</string>
+    <string name="custom_url_scheme">com.example.loaceda</string>
+</resources>
